@@ -1,0 +1,8 @@
+{
+  "name": "Kaway",
+  "description": "A warm, calm listening companion for moments of sadness, burnout, and emotional heaviness in English, Tagalog, and Taglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
